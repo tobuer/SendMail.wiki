@@ -1,2 +1,2 @@
-Welcome to the SendMail wiki!
+# SendMail
 By 徐有健 131220113
