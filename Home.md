@@ -31,7 +31,8 @@ Sendmail在互联网正式出现之前就被初次创造出来了。他从1981�
 在sendmail的发展过程中，阿帕网络转变成了因特网。从线路上低级的数据包到贯穿整个应用协议，这种变化很广泛但是没有立即就发生。sendmail 伴随着标准的变化稳步地进步着，甚至在某些情况下影响着标准。值得注意的是，sendmail存活了下来，甚至随着网络（和如今我们所想的概念相同）规模从几百台主机到成千上万台主机，sendmail变得兴盛繁荣。
 > ### 另一种网络
 值得一提另一种完全不同的邮件标准，在当时被提议时被称为X.400，它是ISO/OSI（International Standards Organization/Open Systems Interconnect，国际标准化组织/开放系统互联）的一部分。X.400是一种二进制协议，用ASN.1（Abstract Syntax Notation 1，抽象描述文法）将消息编码，如今仍然使用于一些互联网协议中，例如LDAP（Lightweight Directory Access Protocol，轻量级目录访问协议）。LDAP反而是X.500的简化版本。X.500是X.400使用的目录服务。sendmail没有做任何尝试去直接与X.400兼容，尽管在当时X.400有一些显著有效的网关服务。虽然当时一开始X.400被许多商业合作商采用，互联网邮件和SMTP赢得了最终的市场地位。
-> 
-17.2dddd
+
 ***
+## 设计原则
+
 
